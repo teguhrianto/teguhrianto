@@ -52,7 +52,7 @@ Not "I asked a chatbot to write my README." Here's where AI shows up in things t
 | Project | Why it's worth a click |
 |:--|:--|
 | **[Mikrotik Templates](https://github.com/teguhrianto/Responsive-Mikrotik-Template)** · 42★ | A professional, modern MikroTik Hotspot theme. — my most-forked open source |
-| **[Groceries Organic Store](https://github.com/teguhrianto/Groceries-Organic-Store)** · 31★ · [live](https://teguhrianto.github.io/Groceries-Organic-Store/) · [npm](https://www.npmjs.com/org/freshcery) | “One storefront. Every framework. Zero lock-in.” Framework-agnostic commerce UI kit — Next.js 16, Astro 7, Vue 3, Web Components; live on npm. |
+| **[Groceries Organic Store](https://github.com/teguhrianto/Groceries-Organic-Store)** · 31★ · [live](https://freshcery.teguhrianto.com/) · [demo](https://freshcery-demo.teguhrianto.com/) · [npm](https://www.npmjs.com/org/freshcery) | “One storefront. Every framework. Zero lock-in.” Framework-agnostic commerce UI kit — Next.js 16, Astro 7, Vue 3, Web Components; live on npm. |
 | **[cepot-agent](https://github.com/teguhrianto/cepot-agent)** | Personal AI agent on Telegram — memory, inline buttons, multi-model fallback, all on Cloudflare's free tier |
 | **[Invoice Generator](https://invoice-generator.teguhrianto.com)** · [code](https://github.com/teguhrianto/invoice-generator) | Client-side invoice maker — professional PDFs, no account, no server, data never leaves the browser |
 
