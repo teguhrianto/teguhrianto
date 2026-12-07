@@ -13,8 +13,8 @@
 
 - **Frontend developer, 7+ years.** Design files in, production interfaces out — HTML/SCSS → Vue → React → Next.js, with the craft still intact on the other side.
 - **126 stars** of open source people ship with (router dashboards, storefront templates) — not tutorial repos.
-- **Won my company's values award twice.** Once for an A/B test that lifted signups *and* lowered ad spend. Once for internal AI tools that shipped ideas in days instead of sprints.
-- **AI in the loop, not in the driver's seat.** It eats the boilerplate; I keep the taste, the review, and the decisions.
+- **Won my company's values award twice.** The first for an A/B test that lifted signups *and* lowered ad spend. The second is an AI story — keep reading.
+- **AI, shipped — not just talked about.** Frontend on a cross-functional AI Innovation Team, plus my own agent running on Cloudflare's free tier. The receipts are below 👇
 
 ```console
 $ whoami
@@ -29,7 +29,17 @@ performance · accessibility · clean code
 $ ls ~/now
 tinyshoots/   conversion pages + A/B tests for a seniors-focused product
 ai-tools/     internal apps that turn "wouldn't it be nice if…" into shipped
+ai-agent/     my own telegram agent, cloudflare workers, zero subscription
 ```
+
+## 🤖 AI, actually shipped
+
+Not "I asked a chatbot to write my README." Here's where AI shows up in things that actually exist:
+
+- **AI Innovation Team @ TinyShoots** — I'm the frontend on a cross-functional AI taskforce, turning non-engineers' ideas into working internal tools. I shipped the **AI Rewriter** feedback form and its dashboard; the citation for my **Q2 2026 Values Reward** was *"Teguh turned our ideas into working tools SOOO quickly."*
+- **[cepot-agent](https://github.com/teguhrianto/cepot-agent)** — my own AI agent on Telegram: Cloudflare Workers + Durable Objects, persistent memory, inline option buttons, and automatic fallback across free models via OpenRouter. No server, no subscription, bring your own key.
+- **AI features inside the product** — not only AI as a dev tool: I build AI-assisted flows into the interfaces I ship.
+- **[AI in the loop](https://teguhrianto.com/blog/building-with-ai), not on autopilot** — AI drafts the mechanical parts; the review, the taste, and the decisions stay mine.
 
 ## 🛠 How I work
 
