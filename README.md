@@ -53,6 +53,8 @@ Not "I asked a chatbot to write my README." Here's where AI shows up in things t
 |:--|:--|
 | **[Mikrotik Templates](https://github.com/teguhrianto/responsive-mikrotik-template-bootstrap4)** · 47★ | Router management dashboards in Bootstrap 4 — my most-forked open source |
 | **[Groceries Organic Store](https://github.com/teguhrianto/Groceries-Organic-Store)** · 31★ | Free organic-store storefront template, still getting cloned |
+| **[cepot-agent](https://github.com/teguhrianto/cepot-agent)** | Personal AI agent on Telegram — memory, inline buttons, multi-model fallback, all on Cloudflare's free tier |
+| **[Invoice Generator](https://invoice-generator.teguhrianto.com)** · [code](https://github.com/teguhrianto/invoice-generator) | Client-side invoice maker — professional PDFs, no account, no server, data never leaves the browser |
 | **[Crossword Game](https://teguhrianto.com/work/crossword-game)** | Daily crossword for a seniors audience — big controls, forgiving input, nothing to install |
 | **[People For Peat](https://teguhrianto.com/work/people-for-peat)** | Peatland conservation campaign site that has to persuade, then convert |
 
