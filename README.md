@@ -12,7 +12,6 @@
 ## ⏱ The 30-second version
 
 - **Frontend developer, 7+ years.** Design files in, production interfaces out — HTML/SCSS → Vue → React → Next.js, with the craft still intact on the other side.
-- **Co-founded [O2System](https://github.com/o2system)** — the world's first PWA PHP framework. I owned the UI/UX; developers actually enjoyed building with it.
 - **126 stars** of open source people ship with (router dashboards, storefront templates) — not tutorial repos.
 - **Won my company's values award twice.** Once for an A/B test that lifted signups *and* lowered ad spend. Once for internal AI tools that shipped ideas in days instead of sprints.
 - **AI in the loop, not in the driver's seat.** It eats the boilerplate; I keep the taste, the review, and the decisions.
@@ -30,7 +29,6 @@ performance · accessibility · clean code
 $ ls ~/now
 tinyshoots/   conversion pages + A/B tests for a seniors-focused product
 ai-tools/     internal apps that turn "wouldn't it be nice if…" into shipped
-o2system/     open source, since 2014
 ```
 
 ## 🛠 How I work
@@ -47,7 +45,6 @@ o2system/     open source, since 2014
 | **[Groceries Organic Store](https://github.com/teguhrianto/Groceries-Organic-Store)** · 31★ | Free organic-store storefront template, still getting cloned |
 | **[Crossword Game](https://teguhrianto.com/work/crossword-game)** | Daily crossword for a seniors audience — big controls, forgiving input, nothing to install |
 | **[People For Peat](https://teguhrianto.com/work/people-for-peat)** | Peatland conservation campaign site that has to persuade, then convert |
-| **[O2System](https://github.com/o2system)** | PWA-first PHP framework — co-founded it, built the entire front end |
 
 ## ✍️ Latest writing
 
