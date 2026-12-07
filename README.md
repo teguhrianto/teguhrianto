@@ -71,7 +71,7 @@ Not "I asked a chatbot to write my README." Here's where AI shows up in things t
   <b>Got something that needs to feel instant?</b><br />
   <a href="mailto:teguh.rianto22@gmail.com">teguh.rianto22@gmail.com</a> · <a href="https://teguhrianto.com">teguhrianto.com</a>
   <br /><br />
-  <sub>Cimahi, Indonesia · remote-friendly · GMT+7 · open to full-time & freelance</sub>
+  <sub>Cimahi, Indonesia · remote-friendly · GMT+7 · open to freelance</sub>
 </p>
 
 <p align="center"><sub>P.S. This README is fast too — no 2 MB images, no trackers, just one small SVG.</sub></p>
